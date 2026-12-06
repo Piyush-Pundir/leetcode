@@ -3,10 +3,8 @@ public:
     int candy(vector<int>& ratings) {
         int n = ratings.size();
 
-        vector<int> left(n), right(n);
-
+        vector<int> left(n);
         left[0] = 1;
-        right[n - 1] = 1;
 
         for (int i = 1; i < n; i++) {
             if (ratings[i] > ratings[i - 1]) {
@@ -17,19 +15,18 @@ public:
             }
         }
 
+        int cur = 1;
+        int sum = max(1, left[n - 1]);
+
         for (int i = n - 2; i >= 0; i--) {
             if (ratings[i] > ratings[i + 1]) {
-                right[i] = right[i + 1] + 1;
+                cur++;
             }
             else {
-                right[i] = 1;
+                cur = 1;
             }
-        }
 
-        int sum = 0;
-
-        for (int i = 0; i < n; i++) {
-            sum += max(left[i], right[i]);
+            sum += max(left[i], cur);
         }
 
         return sum;
