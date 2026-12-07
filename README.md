@@ -155,6 +155,7 @@ My LeetCode solutions and DSA practice repository. Consistently solving problems
 | ------- |
 | [0062-unique-paths](https://github.com/Piyush-Pundir/leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Piyush-Pundir/leetcode/tree/master/0070-climbing-stairs) |
+| [0231-power-of-two](https://github.com/Piyush-Pundir/leetcode/tree/master/0231-power-of-two) |
 | [0282-expression-add-operators](https://github.com/Piyush-Pundir/leetcode/tree/master/0282-expression-add-operators) |
 | [0368-largest-divisible-subset](https://github.com/Piyush-Pundir/leetcode/tree/master/0368-largest-divisible-subset) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Piyush-Pundir/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -372,6 +373,7 @@ My LeetCode solutions and DSA practice repository. Consistently solving problems
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/Piyush-Pundir/leetcode/tree/master/0222-count-complete-tree-nodes) |
+| [0231-power-of-two](https://github.com/Piyush-Pundir/leetcode/tree/master/0231-power-of-two) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -566,6 +568,7 @@ My LeetCode solutions and DSA practice repository. Consistently solving problems
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/Piyush-Pundir/leetcode/tree/master/0044-wildcard-matching) |
+| [0231-power-of-two](https://github.com/Piyush-Pundir/leetcode/tree/master/0231-power-of-two) |
 ## Biconnected Component
 |  |
 | ------- |
