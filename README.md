@@ -22,6 +22,7 @@ My LeetCode solutions and DSA practice repository. Consistently solving problems
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Piyush-Pundir/leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0130-surrounded-regions](https://github.com/Piyush-Pundir/leetcode/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/Piyush-Pundir/leetcode/tree/master/0135-candy) |
+| [0137-single-number-ii](https://github.com/Piyush-Pundir/leetcode/tree/master/0137-single-number-ii) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Piyush-Pundir/leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Piyush-Pundir/leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Piyush-Pundir/leetcode/tree/master/0200-number-of-islands) |
@@ -372,6 +373,7 @@ My LeetCode solutions and DSA practice repository. Consistently solving problems
 ## Bit Manipulation
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/Piyush-Pundir/leetcode/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/Piyush-Pundir/leetcode/tree/master/0191-number-of-1-bits) |
 | [0222-count-complete-tree-nodes](https://github.com/Piyush-Pundir/leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/Piyush-Pundir/leetcode/tree/master/0231-power-of-two) |
