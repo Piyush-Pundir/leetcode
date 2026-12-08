@@ -157,6 +157,7 @@ My LeetCode solutions and DSA practice repository. Consistently solving problems
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/Piyush-Pundir/leetcode/tree/master/0029-divide-two-integers) |
 | [0062-unique-paths](https://github.com/Piyush-Pundir/leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Piyush-Pundir/leetcode/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/Piyush-Pundir/leetcode/tree/master/0231-power-of-two) |
@@ -376,6 +377,7 @@ My LeetCode solutions and DSA practice repository. Consistently solving problems
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/Piyush-Pundir/leetcode/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/Piyush-Pundir/leetcode/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/Piyush-Pundir/leetcode/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/Piyush-Pundir/leetcode/tree/master/0191-number-of-1-bits) |
