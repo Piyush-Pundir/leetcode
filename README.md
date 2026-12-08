@@ -13,6 +13,7 @@ My LeetCode solutions and DSA practice repository. Consistently solving problems
 | [0057-insert-interval](https://github.com/Piyush-Pundir/leetcode/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/Piyush-Pundir/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Piyush-Pundir/leetcode/tree/master/0064-minimum-path-sum) |
+| [0078-subsets](https://github.com/Piyush-Pundir/leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Piyush-Pundir/leetcode/tree/master/0079-word-search) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Piyush-Pundir/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Piyush-Pundir/leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -92,6 +93,7 @@ My LeetCode solutions and DSA practice repository. Consistently solving problems
 | [0022-generate-parentheses](https://github.com/Piyush-Pundir/leetcode/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/Piyush-Pundir/leetcode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/Piyush-Pundir/leetcode/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/Piyush-Pundir/leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Piyush-Pundir/leetcode/tree/master/0079-word-search) |
 | [0282-expression-add-operators](https://github.com/Piyush-Pundir/leetcode/tree/master/0282-expression-add-operators) |
 | [0494-target-sum](https://github.com/Piyush-Pundir/leetcode/tree/master/0494-target-sum) |
@@ -374,6 +376,7 @@ My LeetCode solutions and DSA practice repository. Consistently solving problems
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Piyush-Pundir/leetcode/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/Piyush-Pundir/leetcode/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/Piyush-Pundir/leetcode/tree/master/0191-number-of-1-bits) |
 | [0222-count-complete-tree-nodes](https://github.com/Piyush-Pundir/leetcode/tree/master/0222-count-complete-tree-nodes) |
