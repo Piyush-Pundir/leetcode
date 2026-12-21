@@ -617,6 +617,7 @@ My LeetCode solutions and DSA practice repository. Consistently solving problems
 | [0595-big-countries](https://github.com/Piyush-Pundir/leetcode/tree/master/0595-big-countries) |
 | [0620-not-boring-movies](https://github.com/Piyush-Pundir/leetcode/tree/master/0620-not-boring-movies) |
 | [1148-article-views-i](https://github.com/Piyush-Pundir/leetcode/tree/master/1148-article-views-i) |
+| [1251-average-selling-price](https://github.com/Piyush-Pundir/leetcode/tree/master/1251-average-selling-price) |
 | [1683-invalid-tweets](https://github.com/Piyush-Pundir/leetcode/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Piyush-Pundir/leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Piyush-Pundir/leetcode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
