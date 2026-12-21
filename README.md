@@ -617,6 +617,7 @@ My LeetCode solutions and DSA practice repository. Consistently solving problems
 | [0584-find-customer-referee](https://github.com/Piyush-Pundir/leetcode/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/Piyush-Pundir/leetcode/tree/master/0595-big-countries) |
 | [0620-not-boring-movies](https://github.com/Piyush-Pundir/leetcode/tree/master/0620-not-boring-movies) |
+| [1068-product-sales-analysis-i](https://github.com/Piyush-Pundir/leetcode/tree/master/1068-product-sales-analysis-i) |
 | [1075-project-employees-i](https://github.com/Piyush-Pundir/leetcode/tree/master/1075-project-employees-i) |
 | [1148-article-views-i](https://github.com/Piyush-Pundir/leetcode/tree/master/1148-article-views-i) |
 | [1174-immediate-food-delivery-ii](https://github.com/Piyush-Pundir/leetcode/tree/master/1174-immediate-food-delivery-ii) |
