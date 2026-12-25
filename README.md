@@ -628,6 +628,7 @@ My LeetCode solutions and DSA practice repository. Consistently solving problems
 | [1164-product-price-at-a-given-date](https://github.com/Piyush-Pundir/leetcode/tree/master/1164-product-price-at-a-given-date) |
 | [1174-immediate-food-delivery-ii](https://github.com/Piyush-Pundir/leetcode/tree/master/1174-immediate-food-delivery-ii) |
 | [1193-monthly-transactions-i](https://github.com/Piyush-Pundir/leetcode/tree/master/1193-monthly-transactions-i) |
+| [1204-last-person-to-fit-in-the-bus](https://github.com/Piyush-Pundir/leetcode/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1211-queries-quality-and-percentage](https://github.com/Piyush-Pundir/leetcode/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/Piyush-Pundir/leetcode/tree/master/1251-average-selling-price) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Piyush-Pundir/leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
