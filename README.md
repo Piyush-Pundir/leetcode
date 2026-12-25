@@ -614,6 +614,7 @@ My LeetCode solutions and DSA practice repository. Consistently solving problems
 |  |
 | ------- |
 | [0180-consecutive-numbers](https://github.com/Piyush-Pundir/leetcode/tree/master/0180-consecutive-numbers) |
+| [0185-department-top-three-salaries](https://github.com/Piyush-Pundir/leetcode/tree/master/0185-department-top-three-salaries) |
 | [0197-rising-temperature](https://github.com/Piyush-Pundir/leetcode/tree/master/0197-rising-temperature) |
 | [0550-game-play-analysis-iv](https://github.com/Piyush-Pundir/leetcode/tree/master/0550-game-play-analysis-iv) |
 | [0577-employee-bonus](https://github.com/Piyush-Pundir/leetcode/tree/master/0577-employee-bonus) |
