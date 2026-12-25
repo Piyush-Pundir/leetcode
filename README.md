@@ -631,6 +631,7 @@ My LeetCode solutions and DSA practice repository. Consistently solving problems
 | [1204-last-person-to-fit-in-the-bus](https://github.com/Piyush-Pundir/leetcode/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1211-queries-quality-and-percentage](https://github.com/Piyush-Pundir/leetcode/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/Piyush-Pundir/leetcode/tree/master/1251-average-selling-price) |
+| [1321-restaurant-growth](https://github.com/Piyush-Pundir/leetcode/tree/master/1321-restaurant-growth) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Piyush-Pundir/leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/Piyush-Pundir/leetcode/tree/master/1633-percentage-of-users-attended-a-contest) |
 | [1683-invalid-tweets](https://github.com/Piyush-Pundir/leetcode/tree/master/1683-invalid-tweets) |
